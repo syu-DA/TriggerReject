@@ -1,0 +1,13 @@
+<html>
+  <body>
+    <p>Redirecting, please wait...</p>
+    <script>
+      // Trigger the second flow for Reject
+      fetch('https://default805a6913d53246d5825ac983de7a8d.d2.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/2d57275032094fe78fe5ff81ae892dbb/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=ophgaobmCOFTeFXQP8d_3LRN_D2ryyCZHdzeN9CWhRI&decision=Rejected')
+        .catch(err => console.log(err));
+
+      // Redirect immediately to Thank You page
+      window.location.href = 'https://syu-da.github.io/Sales-Contract/ThankYou.html';
+    </script>
+  </body>
+</html>
